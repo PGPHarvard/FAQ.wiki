@@ -1,7 +1,6 @@
-# Navigation
-
-* [Back to FAQ Home](README.md)
+* [Back to FAQ Home](PGPHarvard/FAQ/wiki)
 * [Back to Harvard PGP Home](http://my.pgp-hms.org)
+
 
 # General FAQ
 ## Enrollment
