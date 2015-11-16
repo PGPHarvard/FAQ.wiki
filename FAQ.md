@@ -1,3 +1,5 @@
+This wiki collects some frequently asked questions about the Harvard Personal Genome Project (PGP). If you haven't heard of the PGP before, this page is for you. Otherwise, try the other three pages:
+
 * **Looking to learn more about the PGP, or thinking about joining?** See the [General FAQ](./General-FAQ)
 * **Already a participant?** See the [Participant FAQ](./Participant-FAQ)
 * **Are you a researcher?** See the [Researcher FAQ](./Researcher-FAQ)
