@@ -1,4 +1,4 @@
-* [Back to FAQ Home](../)
+* [Back to FAQ Home](./wiki)
 * [Back to Harvard PGP Home](http://my.pgp-hms.org)
 
 
