@@ -3,8 +3,6 @@
 * [Back to FAQ Home](README.md)
 * [Back to Harvard PGP Home](http://my.pgp-hms.org)
 
-#  Participant FAQ
-
 ## Now that I'm enrolled, how can I participate? 
 Once you are enrolled in the Harvard PGP, there are many ways to participatethat are extremely valuable to researchers, even before you have a sequenced genome. This is often an overlooked component of the Harvard PGP, and as a participant, it is important to recognize that the data you share, with or without a sequenced genome, is still vital to researchers and lays the groundwork for revolutionizing the way human genomics research is conducted and funded. 
 
