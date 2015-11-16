@@ -2,7 +2,6 @@
 * [Back to Harvard PGP Home](http://my.pgp-hms.org)
 
 
-# General FAQ
 ## Enrollment
 
 ### Are you still enrolling participants?
