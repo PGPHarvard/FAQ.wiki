@@ -1,6 +1,6 @@
-* Looking to learn more about the PGP, or thinking about joining? See the [General FAQ](./General-FAQ)
-* Already a participant? See the [Participant FAQ](./Participant-FAQ)
-* Are you a researcher? See the [Researcher FAQ](./Researcher-FAQ)
+* **Looking to learn more about the PGP, or thinking about joining?** See the [General FAQ](./General-FAQ)
+* **Already a participant?** See the [Participant FAQ](./Participant-FAQ)
+* **Are you a researcher?** See the [Researcher FAQ](./Researcher-FAQ)
 * Back to [Harvard PGP Home](http://my.pgp-hms.org)
 
 # What is the Harvard PGP?
