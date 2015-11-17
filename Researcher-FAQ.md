@@ -9,8 +9,26 @@ There is a consolidated database of the Harvard PGP available for download:
 
 Available in the above link is a SQLite3 database (around 140Mb uncompressed) that holds information available from participant profiles along with data retrieved from participant GET-Evidence reports.  Also available are the comma and tab space delimited files used to create the SQLite3 database.  Data is periodically retrieved from the Harvard PGP site and the above link represents the most recent snapshot of the database taken.
 
-The spreadsheets and SQLite3 database only represent most of the data provided by the participants profile, including phenotype data, health record information and genome file locations.  URLs to full genomic data and participant uploaded data (such as 23andMe genotype data, etc.) can be found from participants profiles as well as consulting the appropriate entries in the above consolidated database.  For an introduction to the above database and visualization tool, see the [untap Introduction page](https://github.com/abeconnelly/untap/blob/master/Introduction.md).
+The spreadsheets and SQLite3 database only represent most of the data provided by the participants profile, including phenotype data, health record information and genome file locations.  URLs to full genomic data and participant uploaded data (such as 23andMe genotype data, etc.) can be found from participants profiles as well as consulting the appropriate entries in the above consolidated database.  For an introduction to the above database and visualization tool, see the [Untap Introduction page](https://github.com/abeconnelly/untap/blob/master/Introduction.md).
 
 Source code for download and presentation of the above database can be found on the [untap](https://github.com/abeconnelly/untap) repository.
 
 Please feel free to email the Harvard Personal Genome Project staff if you have any questions or run into any problems.
+
+### What data is available through the PGP?
+
+As of September 2015, we have over 200 whole genomes available and over two thousand individuals have completed survey responses. This reference about the available data may help: [PGP Data Summary](https://github.com/PGPHarvard/data-summary/blob/master/README.md).
+
+To see some examples of the datasets, including whole genomes, available through Harvard PGP, you can see our [participant profiles](https://my.pgp-hms.org/users); to see examples of the reports provided as a courtesy to participants, see the [GET-Evidence Reports](http://evidence.pgp-hms.org/genomes); the PGP cell lines are also available from [the Coriell Institute for Medical Research](https://catalog.coriell.org/0/Sections/Collections/NIGMS/PGPs.aspx?PgId=772&coll=GM).
+
+### What traits are covered under the PGP surveys / What should I know about the surveys?
+
+The survey questions are [available online](https://github.com/PGPHarvard/pgp-surveys/tree/master/Surveys).
+
+The survey responses are [available as well](https://my.pgp-hms.org/google_surveys).
+
+### What license is the PGP data under?
+
+All genomic and health data available on the Harvard Personal Genome Project page are under a [CC0](https://creativecommons.org/about/cc0) license allowing unencumbered and free use by anyone around the world.  The CC0 license allows for the use of the Harvard Personal Genome Project data without the need for additional permission or the need to credit the Harvard Personal Genome Project.
+
+
