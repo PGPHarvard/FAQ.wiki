@@ -21,11 +21,15 @@ As of September 2015, we have over 200 whole genomes available and over two thou
 
 To see some examples of the datasets, including whole genomes, available through Harvard PGP, you can see our [participant profiles](https://my.pgp-hms.org/users); to see examples of the reports provided as a courtesy to participants, see the [GET-Evidence Reports](http://evidence.pgp-hms.org/genomes); the PGP cell lines are also available from [the Coriell Institute for Medical Research](https://catalog.coriell.org/0/Sections/Collections/NIGMS/PGPs.aspx?PgId=772&coll=GM).
 
-### What traits are covered under the PGP surveys / What should I know about the surveys?
+### What traits are covered under the PGP surveys?
 
 The survey questions are [available online](https://github.com/PGPHarvard/pgp-surveys/tree/master/Surveys).
 
-The survey responses are [available as well](https://my.pgp-hms.org/google_surveys).
+The survey responses are [available as well](https://my.pgp-hms.org/google_surveys) or can be browsed interactively through [Untap](https://workbench.su92l.arvadosapi.com/collections/3ccedff14c04af4d96e41e96648c55e2+3173/html/index.html)
+
+### What should I know about the survey responses?
+
+Anyone enrolled (i.e. they have passed the consent quiz) can take surveys. Surveys can be taken multiple times. Some subset of those who have filled out surveys have also had their genome sequenced.
 
 ### What license is the PGP data under?
 
