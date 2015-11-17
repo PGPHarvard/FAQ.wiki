@@ -71,7 +71,7 @@ If you choose that option, you can continue to keep up to date with news about t
 ### How do I upload my medical records to Healthvault?
 You can find instructions on your PGP Harvard account. Please follow the [instructions](https://my.pgp-hms.org/phrccr) there. If you have problems, please let us know. 
 
-### Does Micrsoft Healthvault update automatically? 
+### Does Microsoft Healthvault update automatically? 
 Unfortunately, Healthvault does not automatically update in our system. You can find instructions for updating your Healthvault data [here](https://my.pgp-hms.org/phrccr) through your PGP Harvard account. 
 
 ### How can I upload other Health Records?
