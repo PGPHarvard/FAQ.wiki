@@ -81,3 +81,16 @@ The data would then be linked to your profile, and if anyone wants to do a deep 
 
 ## How can I withdraw from the Harvard PGP? 
 You are free to decide at any time that you no longer want your tissue samples, DNA sequence data, cell lines or other information to be used as part of this study. However, it may not be possible to prevent the future use of your data, cell lines and/or other information in certain circumstances. For more information on this, please refer to the [consent for participation PDF](https://my.pgp-hms.org/static/PGP_Consent_2015-05-05_online_stamped.pdf). 
+
+### What has the PGP data been used for?
+The PGP data has been helpful to many researchers, however since we do require neither credit nor notice be given to the PGP for use of the data we cannot provide a comprehensive listing. Below are a few publications using PGP data:
+
+* [Informing the Design of Direct-to-Consumer Interactive Personal Genomics Reports. 2015.](http://www.jmir.org/2015/6/e146/)
+* [Extensive sequencing of seven human genomes to characterize benchmark reference materials. 2015.](http://biorxiv.org/content/biorxiv/early/2015/09/15/026468.full.pdf)
+* [Harvard Personal Genome Project: lessons from participatory public research. 2014.] (http://www.biomedcentral.com/content/pdf/gm527.pdf)
+* [Accurate whole-genome sequencing and haplotyping from 10 to 20 human cells. 2012.](http://www.nature.com/nature/journal/v487/n7406/full/nature11236.html)
+* [A public resource facilitating clinical use of genomes. 2012.](http://www.pnas.org/content/109/30/11920.short)
+* [SNPedia: a wiki supporting personal genome annotation, interpretation and analysis. 2011.](http://nar.oxfordjournals.org/content/40/D1/D1308.full)
+* [Personal genomes in progress: from the Human Genome Project to the Personal Genome Project. 2010.](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3181947/)
+* [From genetic privacy to open consent. 2008.](http://www.nature.com/nrg/journal/v9/n5/abs/nrg2360.html)
+
