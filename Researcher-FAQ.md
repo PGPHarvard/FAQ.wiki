@@ -35,4 +35,22 @@ Anyone enrolled (i.e. they have passed the consent quiz) can take surveys. Surve
 
 All genomic and health data available on the Harvard Personal Genome Project page are under a [CC0](https://creativecommons.org/about/cc0) license allowing unencumbered and free use by anyone around the world.  The CC0 license allows for the use of the Harvard Personal Genome Project data without the need for additional permission or the need to credit the Harvard Personal Genome Project.
 
-### 
+##Data Snapshots
+###23andMe Data Snapshot (10 Sept 2015)
+https://workbench.su92l.arvadosapi.com/collections/su92l-4zz18-575f0kqveim8ggn
+
+###174 MasterVar Snapshot (05 August 2014)
+https://workbench.qr1hi.arvadosapi.com/collections/qr1hi-4zz18-19i6chr3fhfbb95
+
+###179 VCF Snapshot (April 10, 2015)
+https://workbench.su92l.arvadosapi.com/collections/su92l-4zz18-ppslk16xrt1fdoo
+
+###179 Complete Genomics Data
+https://workbench.su92l.arvadosapi.com/collections/su92l-4zz18-6tvc9csazv33exn
+
+####More info
+If you are interested in using [Arvados](arvados.org) to complete your annotation work, you can see a sample annotation pipeline here:
+https://workbench.su92l.arvadosapi.com/pipeline_templates/su92l-p5p6p-x2w4hue3jyqyrgt
+
+For more detailed methods about how the VCF and Complete Genomics collections were created, please see:
+https://peerj.com/preprints/1426/
