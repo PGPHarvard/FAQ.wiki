@@ -3,17 +3,6 @@
 
 ### Researcher Requests for PGP Data
 
-There is a consolidated database of the Harvard PGP available for download:
-
-* [Consolidated Database for the Harvard PGP](https://workbench.su92l.arvadosapi.com/collections/3ccedff14c04af4d96e41e96648c55e2+3173/html/index.html)
-
-Available in the above link is a SQLite3 database (around 140Mb uncompressed) that holds information available from participant profiles along with data retrieved from participant GET-Evidence reports.  Also available are the comma and tab space delimited files used to create the SQLite3 database.  Data is periodically retrieved from the Harvard PGP site and the above link represents the most recent snapshot of the database taken.
-
-The spreadsheets and SQLite3 database only represent most of the data provided by the participants profile, including phenotype data, health record information and genome file locations.  URLs to full genomic data and participant uploaded data (such as 23andMe genotype data, etc.) can be found from participants profiles as well as consulting the appropriate entries in the above consolidated database.  For an introduction to the above database and visualization tool, see the [Untap Introduction page](https://github.com/abeconnelly/untap/blob/master/Introduction.md).
-
-Source code for download and presentation of the above database can be found on the [untap](https://github.com/abeconnelly/untap) repository.
-
-Please feel free to email the Harvard Personal Genome Project staff if you have any questions or run into any problems.
 
 ### What data is available through the PGP?
 
@@ -36,6 +25,19 @@ Anyone enrolled (i.e. they have passed the consent quiz) can take surveys. Surve
 All genomic and health data available on the Harvard Personal Genome Project page are under a [CC0](https://creativecommons.org/about/cc0) license allowing unencumbered and free use by anyone around the world.  The CC0 license allows for the use of the Harvard Personal Genome Project data without the need for additional permission or the need to credit the Harvard Personal Genome Project.
 
 ##Data Snapshots
+###Phenotypes
+There is a consolidated database of the Harvard PGP available for download:
+
+* [Consolidated Database for the Harvard PGP](https://workbench.su92l.arvadosapi.com/collections/3ccedff14c04af4d96e41e96648c55e2+3173/html/index.html)
+
+Available in the above link is a SQLite3 database (around 140Mb uncompressed) that holds information available from participant profiles along with data retrieved from participant GET-Evidence reports.  Also available are the comma and tab space delimited files used to create the SQLite3 database.  Data is periodically retrieved from the Harvard PGP site and the above link represents the most recent snapshot of the database taken.
+
+The spreadsheets and SQLite3 database only represent most of the data provided by the participants profile, including phenotype data, health record information and genome file locations.  URLs to full genomic data and participant uploaded data (such as 23andMe genotype data, etc.) can be found from participants profiles as well as consulting the appropriate entries in the above consolidated database.  For an introduction to the above database and visualization tool, see the [Untap Introduction page](https://github.com/abeconnelly/untap/blob/master/Introduction.md).
+
+Source code for download and presentation of the above database can be found on the [untap](https://github.com/abeconnelly/untap) repository.
+
+Please feel free to email the Harvard Personal Genome Project staff if you have any questions or run into any problems.
+
 ###23andMe Data Snapshot (10 Sept 2015)
 https://workbench.su92l.arvadosapi.com/collections/su92l-4zz18-575f0kqveim8ggn
 
