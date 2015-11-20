@@ -51,6 +51,9 @@ https://workbench.su92l.arvadosapi.com/collections/su92l-4zz18-ppslk16xrt1fdoo
 https://workbench.su92l.arvadosapi.com/collections/su92l-4zz18-6tvc9csazv33exn
 
 ####More info
+If you have the Arvados command-line tools installed, you can use arv-get instead.
+http://doc.arvados.org/user/tutorials/tutorial-keep-get.html
+
 If you are interested in using [Arvados](arvados.org) to complete your annotation work, you can see a sample annotation pipeline here:
 https://workbench.su92l.arvadosapi.com/pipeline_templates/su92l-p5p6p-x2w4hue3jyqyrgt
 
