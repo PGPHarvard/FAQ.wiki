@@ -8,7 +8,8 @@ Some of the ways you can participate prior to sequencing:
   * **Trait surveys** - This standardized data sets a foundation for understanding more about your "phenotype" and helps establish a prevalence and associations for these various traits and diseases in participants.
   * **Trait data** - This will be collected via online questionnaires, uploading of your personal health record (PHR), and other platforms. Information gathered includes allergies, immunizations, personal medical history, medications, physical traits and measurements, diet, ethnicity/ancestry, lifestyle, environmental exposures and other traits. 
   * **Donate data you already have or may later obtain** - by donating your 23andme, Ancestry DNA, or other sequencing or genotyping data you may have obtained elsewhere.
-  * **Keep your profile up to date** - by keeping your data up to date, including medical data and any other data you are willing to share, you provide invaluable resources to researchers.	
+  * **Keep your profile up to date** - by keeping your data up to date, including medical data and any other data you are willing to share, you provide invaluable resources to researchers.
+  * **Add  your name publicly to your profile through our ["real names" option](http://blog.personalgenomes.org/2014/12/18/pgp-harvard-updates-including-a-new-real-name-option/), should you feel that is right for you. 	
   * **Third-party studies** - The Harvard PGP periodically connects participants with other opportunities like  research studies or surveys that might be appropriate or of interest to our participants. All participants qualify for some of these activities and for others, only participants with sequenced genomes can participate. 
   * **Conferences and Labs** - The Harvard PGP hosts an annual conference and participant-oriented labs event in Boston called the GETConference and GETLabs. In 2015 the event was entitled GET Global and was held in Vienna, Austria, to celebrate our 3 international partners, PGP Canada, PGP UK, and Genom Austria. We also partnered with the Mind First Foundation for the first [MindEx Conference and PGPalooza](http://mindfirstfoundation.org/mindex2015/), another annual Boston event open to PGP participants! These events directly put researchers and participants face to face. 
 
@@ -103,4 +104,3 @@ The PGP data has been helpful to many researchers, however since we do require n
 * [SNPedia: a wiki supporting personal genome annotation, interpretation and analysis. 2011.](http://nar.oxfordjournals.org/content/40/D1/D1308.full)
 * [Personal genomes in progress: from the Human Genome Project to the Personal Genome Project. 2010.](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3181947/)
 * [From genetic privacy to open consent. 2008.](http://www.nature.com/nrg/journal/v9/n5/abs/nrg2360.html)
-
