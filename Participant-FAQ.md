@@ -15,37 +15,35 @@ Some of the ways you can participate prior to sequencing:
 
 
 ## Specimens/Sequencing
-### In what order are participants sequenced? 
-Once you have passed the enrollment requirements for participation in the PGP, there are no selection or prioritization criteria other than "the ability to give a sample at a collection event" that determine whether a participant would potentially have a genome sequenced and returned to them. There is no prioritization in response to donations, and also no prioritization based on when a participant joined the project (i.e. there is no "queue"). Sequencing is still a costly and time-consuming process, and it occurs as resources are available. 
+### In what order are participants sequenced?
+Once you have passed the enrollment requirements for participation in the PGP, there are no selection or prioritization criteria other than "the ability to give a sample at a collection event" that determine whether a participant would potentially have a genome sequenced and returned to them. There is no prioritization in response to donations, and also no prioritization based on when a participant joined the project (i.e. there is no "queue"). Sequencing is still a costly and time-consuming process, and it occurs as resources are available.
 
-While we don’t prioritize sequencing in return for donations, participants are welcome to pursue sequencing through [third parties](http://arep.med.harvard.edu/gmc/genome_services.html) and donate their data to the PGP or participate in the [recently announced sequencing opportunity for PGP participants](http://www.prnewswire.com/news-releases/veritas-genetics-breaks-1000-whole-genome-barrier-300150585.html) through Veritas Genetics. 
+While we don’t prioritize sequencing in return for donations, participants are welcome to pursue sequencing through [third parties](http://arep.med.harvard.edu/gmc/genome_services.html) and donate their data to the PGP or participate in the [recently announced sequencing opportunity for PGP participants](http://www.prnewswire.com/news-releases/veritas-genetics-breaks-1000-whole-genome-barrier-300150585.html) through Veritas Genetics.
 
-### When will my genome be available? 
-All blood samples collected in our blood collection events over the past year or more are in the sequencing pipeline. Some are awaiting sequencing and are safely stored in our freezers, and some are at various stages of the actual sequencing process. 
+### When will my genome be available?
+All blood samples collected in our blood collection events over the past year or more are in the sequencing pipeline. Some are awaiting sequencing and are safely stored in our freezers, and some are at various stages of the actual sequencing process.
 
-As you know, sequencing is a lengthy and complex process, and once the sequencing is complete, there is still more that has to be done on our end before your genome is ready to be released to you. Our staff is small, so we have to do the work in batches, thus making the process take longer than we wish it would, and it can often take a year or more. 
+As you know, sequencing is a lengthy and complex process, and once the sequencing is complete, there is still more that has to be done on our end before your genome is ready to be released to you. Our staff is small, so we have to do the work in batches, thus making the process take longer than we wish it would, and it can often take a year or more.
 
 ### Do you have a test kit?
-We do not currently send out test kits as we are unable to accept blood at this time unless it is collected in one of our group events. We let participants know about upcoming collection events through email announcements and the [PGP site](https://my.pgp-hms.org). However, the Harvard PGP is actively seeking out alternatives to specimen donation in the future. 
+We do not currently send out test kits as we are unable to accept blood at this time unless it is collected in one of our group events. We let participants know about upcoming collection events through email announcements and the [PGP site](https://my.pgp-hms.org). However, the Harvard PGP is actively seeking out alternatives to specimen donation in the future.
 
-### How can I fund my own genome sequencing? 
+### How can I fund my own genome sequencing?
 At this time we are not set up for participants to fund their own sequencing through the Harvard PGP. However, if you are interested in having your genome sequenced on your own, the Harvard PGP is capable of accepting donated genomes. In order to participate in our project, it is not required that the genome be sequenced through PGP channels only.
-   
-The Harvard PGP cannot directly recommend or endorse Direct to Consumer (DTC) sequencing providers. However, you may find this [List of Personal Genome Sequencing and Interpretation Services](http://arep.med.harvard.edu/gmc/genome_services.html) a useful place to start your own research into what may be appropriate for you. This list is not necessarily up-to-date, comprehensive, or recommended by the PGP or any affiliated institutions.  
 
-Participants now have an additional option for sequencing through the [recently announced sequencing opportunity for PGP participants](http://www.prnewswire.com/news-releases/veritas-genetics-breaks-1000-whole-genome-barrier-300150585.html) through Veritas Genetics, which will be set up as a third party activity in the coming weeks.  
+The Harvard PGP cannot directly recommend or endorse Direct to Consumer (DTC) sequencing providers. However, you may find this [List of Personal Genome Sequencing and Interpretation Services](http://arep.med.harvard.edu/gmc/genome_services.html) a useful place to start your own research into what may be appropriate for you. This list is not necessarily up-to-date, comprehensive, or recommended by the PGP or any affiliated institutions.
+
+Participants now have an additional option for sequencing through the [recently announced sequencing opportunity for PGP participants](http://www.prnewswire.com/news-releases/veritas-genetics-breaks-1000-whole-genome-barrier-300150585.html) through Veritas Genetics, which will be set up as a third party activity in the coming weeks.
 
 ### Donation of other genetic data
 At this time the Harvard PGP is not set up to accept donation of other genetic data except under special circumstances. We are working on having the capability, however. Please contact us if you have questions.
 
 ### What happened to my saliva sample?
-The PGP collected saliva samples from many PGP participants in the past. Those samples are still safely banked, and that is incredibly valuable data that we hope to utilize one day. 
+The PGP collected saliva samples from many PGP participants in the past. Those samples are still safely banked, and that is incredibly valuable data that we hope to utilize one day.
 
-We are a small but growing study, sequencing is costly, and technology is changing rapidly. What we initially set out to do has conceptually stayed constant. However, how we are getting there has had to shift based on real-world variables that are not always within our control. 
+We are a small but growing study, sequencing is costly, and technology is changing rapidly. What we initially set out to do has conceptually stayed constant. However, how we are getting there has had to shift based on real-world variables that are not always within our control.
 
-Our team of researchers are continually seeking funding for sequencing and forging new relationships with industry partners in the hopes of bringing innovative solutions to participant sequencing needs. 
-
-
+Our team of researchers are continually seeking funding for sequencing and forging new relationships with industry partners in the hopes of bringing innovative solutions to participant sequencing needs.
 
 ## Sample Collection General Information
 ### Events
