@@ -3,12 +3,26 @@
 
 ### Researcher Requests for PGP Data
 
-
 ### What data is available through the PGP?
+The Harvard Personal Genome Project participant page, located at [my.pgp-hms.org](https://my.pgp-hms.org), holds information on participant data.
+
+Each Harvard Personal Genome Project participant has a profile page listing their available information.
+For example, the [profile participant for hu43860C](https://my.pgp-hms.org/profile/hu43860C) has medical information, the results of surveys provided by the Harvard Personal Genome Project and links to data files associated with this participant, including whole genome data and genotype data.
+
+The Harvard Personal Genome Project can be used to search for:
+
+* [participant profiles](https://my.pgp-hms.org/users)
+* [participant surveys](https://my.pgp-hms.org/google_surveys)
+* [specimens](https://my.pgp-hms.org/specimens)
+* [public genetic data](https://my.pgp-hms.org/public_genetic_data)
+
+among others.  Please consult the [Harvard Personal Genome Project page](https://my.pgp-hms.org/) for more detail.
 
 As of September 2015, we have over 200 whole genomes available and over two thousand individuals have completed survey responses. This reference about the available data may help: [PGP Data Summary](https://github.com/PGPHarvard/data-summary/blob/master/README.md).
 
-To see some examples of the datasets, including whole genomes, available through Harvard PGP, you can see our [participant profiles](https://my.pgp-hms.org/users); to see examples of the reports provided as a courtesy to participants, see the [GET-Evidence Reports](http://evidence.pgp-hms.org/genomes); the PGP cell lines are also available from [the Coriell Institute for Medical Research](https://catalog.coriell.org/0/Sections/Collections/NIGMS/PGPs.aspx?PgId=772&coll=GM).
+To see examples of the reports provided as a courtesy to participants, see the [GET-Evidence Reports](http://evidence.pgp-hms.org/genomes).
+
+The PGP cell lines are also available from [the Coriell Institute for Medical Research](https://catalog.coriell.org/0/Sections/Collections/NIGMS/PGPs.aspx?PgId=772&coll=GM).
 
 ### What traits are covered under the PGP surveys?
 
@@ -16,22 +30,52 @@ The survey questions are [available online](https://github.com/PGPHarvard/pgp-su
 
 The survey responses are [available as well](https://my.pgp-hms.org/google_surveys) or can be browsed interactively through [Untap](https://workbench.su92l.arvadosapi.com/collections/3ccedff14c04af4d96e41e96648c55e2+3173/html/index.html)
 
+### Who should I contact if run into problems/need help/have other questions?
+
+Please see the [contact form on our website](https://my.pgp-hms.org/message/new).
+
 ### What should I know about the survey responses?
 
 Anyone enrolled (i.e. they have passed the consent quiz) can take surveys. Surveys can be taken multiple times. Some subset of those who have filled out surveys have also had their genome sequenced.
 
-### What license is the PGP data under?
+### What license is the PGP data under? Do I need to give credit to the Harvard Personal Genome Project if I use this data?
 
 All genomic and health data available on the Harvard Personal Genome Project page are under a [CC0](https://creativecommons.org/about/cc0) license allowing unencumbered and free use by anyone around the world.  The CC0 license allows for the use of the Harvard Personal Genome Project data without the need for additional permission or the need to credit the Harvard Personal Genome Project.
 
-### Profile Data
-Researchers sometimes ask if the profile data is available in a machine-friendly format.
+### Is there a more structured way to get participant profile information than scraping the Harvard Personal Genome Project website?
 
-You can try parsing the JSON instead of html, which can be accessed simply by adding "&format=json" to the end of a participant profile, like so:
+Often, a `.json` extension can be added to the end to receive the information in `JSON` format from the Harvard Personal Genome Project website.
 
-https://my.pgp-hms.org/profile_public?hex=hu43860C&format=json
+For example, [https://my.pgp-hms.org/profile/hu43860C.json](https://my.pgp-hms.org/profile/hu43860C.json) will return the JSON formatted page for the [hu4380C participant's profile page]https://my.pgp-hms.org/profile/hu43860C). The same data may be accessed through [https://my.pgp-hms.org/profile_public?hex=hu43860C&format=json](https://my.pgp-hms.org/profile_public?hex=hu43860C&format=json).
+
+Other pages can be done in the same way.  For example:
+
+* [https://my.pgp-hms.org/users.json](https://my.pgp-hms.org/users.json)
+* [https://my.pgp-hms.org/specimens.json](https://my.pgp-hms.org/specimens.json)
+* [https://my.pgp-hms.org/public_genetic_data.json](https://my.pgp-hms.org/public_genetic_data.json)
+
+Appending a `&json=true` at the end of a GET-Evidence report will also yield JSON output.  For example:
+
+* [http://evidence.pgp-hms.org/genomes?display_genome_id=8280b5e784be559f7e817261129575d5dc10c46e&json=true](http://evidence.pgp-hms.org/genomes?display_genome_id=8280b5e784be559f7e817261129575d5dc10c46e&json=true)
+
 
 Additionally, please see Untap, which contains a snapshot of some of the phenotype data in sqlite3 format.
+
+### Where can I get the FASTQ/BAM/VCF/etc. files?
+
+Most genomic data available through the Harvard Personal Genome Project site is only available in the format provided to us by Complete Genomics (CGI) and would need to be converted.
+All other file formats (e.g. SAM, BAM, FASTQ, VCF, etc.) are not directly provided for released whole genome data and would need to be derived by using other tools.
+
+CGI provides a suite of tools for use in analyzing and converting their data called [cgatools](http://cgatools.sourceforge.net/).
+Some of the data files provided to us by CGI are not available through participant profiles but are available through an [Arvados collection](https://workbench.su92l.arvadosapi.com/projects/su92l-j7d0g-nf54gdds5jj03tc#Data_collections) and mirrored on a [Google drive](https://console.developers.google.com/storage/browser/pgp-harvard-data-public/).
+For information on accessing data on the Google drive, please see [our blog post](http://blog.personalgenomes.org/2014/05/30/pgp-harvard-data-in-google-cloud-storage/).
+In the future this may change, but due to space concerns, we do not make available the unaligned read information provided to us by CGI.
+
+Participants are allowed to upload any data they like, which includes FASTQ and BAM files, among others.
+This means that some data in other formats, such as BAM or FASTQ, is available because a participant uploaded the
+data themselves.
+Feel free to search the Harvard Personal Genome Project site for any additional genomic data that you might find useful.
+For example, looking for FASTQ on the [public genetic data page](https://my.pgp-hms.org/public_genetic_data) shows a few participant uploaded FASTQ files.
 
 ##Data Snapshots
 ###Phenotypes
