@@ -20,6 +20,10 @@ among others.  Please consult the [Harvard Personal Genome Project page](https:/
 
 As of September 2015, we have over 200 whole genomes available and over two thousand individuals have completed survey responses. This reference about the available data may help: [PGP Data Summary](https://github.com/PGPHarvard/data-summary/blob/master/README.md).
 
+Additionally,  there is a consolidated database of the Harvard PGP available for download (see later in the FAQ for a more detailed description):
+
+* [Consolidated Database for the Harvard PGP](https://workbench.su92l.arvadosapi.com/collections/3ccedff14c04af4d96e41e96648c55e2+3173/html/index.html)
+
 To see examples of the reports provided as a courtesy to participants, see the [GET-Evidence Reports](http://evidence.pgp-hms.org/genomes).
 
 The PGP cell lines are also available from [the Coriell Institute for Medical Research](https://catalog.coriell.org/0/Sections/Collections/NIGMS/PGPs.aspx?PgId=772&coll=GM).
