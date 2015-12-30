@@ -11,7 +11,7 @@ If you are a US citizen or permanent resident, you are eligible to become a part
 
 We do, however, welcome donated data, and if you have other data available you are willing to donate to the project such as health data, completion of our trait surveys, 23andme or other direct to consumer sequencing data, etc., that information is very helpful to researchers.
 
-If you are not already aware, PersonalGenomes.org now has other international partners, and the family is growing. Perhaps one of them may be a good fit. To date they are Genom Austria, PGP UK, and PGP Canada.
+If you are not already aware, PersonalGenomes.org now has other international partners, and the family is growing. Perhaps one of them may be a good fit. To date they are [Genom Austria](http://www.personalgenomes.org/austria), [PGP UK](http://www.personalgenomes.org/uk), and [PGP Canada](http://www.personalgenomes.org/canada).
 
 Should you still be interested in participating in our study, Harvard PGP, don’t worry about the address issue for now. Its not required for participation. We use your address to target geographic notification for collection events, and if we start shipping kits again, then we would only be able to support US addresses for that (and then an address would be required to receive a kit).
 
