@@ -6,9 +6,6 @@
 ### Should I join?
 That is a decision you should make after thoroughly reading and understanding the participation documents on the [Harvard PGP site](http://www.personalgenomes.org/harvard/sign-up).  Should you decide to join the Harvard PGP, you will then need to successfully complete the enrollment process. Participation isn't for everyone.
 
-### Sharing participation issues with family
-The article ["Why public genomics is not a purely personal decision" by Dan Vorhaus](http://genomesunzipped.org/2010/10/why-public-genomics-is-not-a-purely-personal-decision.php) may be a useful one to share with your family.  It is an article published in Genomes Unzipped where Dan Vorhaus discussing the potential impact of public genomics on the families of participants. In Dan Vorhaus's article, he also includes a copy of the letter he sent to his own family.
-
 ### Can I join if I live in another country?
 If you are a US citizen or permanent resident, you are eligible to become a participant in the Harvard PGP project even if you are residing in another country. However, unless you happen to be in the US when a collection event is happening, you will not be able to donate a sample for sequencing at this time.
 
@@ -47,8 +44,7 @@ If you are not already aware, PersonalGenomes.org now has other international pa
 Should you still be interested in participating in our study, feel free to fill out your international address for now. US citizenship is required, but a US address is not required for participation. We use your address to target geographic notification for collection events, and if we start shipping kits again, then we would only be able to support US addresses for that (at that time a US address would be required to receive a kit).
 
 ### Sharing participation issues with family
-The following link may be a useful one to share with your family. It is an article published in Genomes Unzipped by Dan Vorhaus discussing the potential impact of public genomics on the families of participants. In this article, he also includes a copy of the letter he sent to his own family.
-http://genomesunzipped.org/2010/10/why-public-genomics-is-not-a-purely-personal-decision.php
+The article ["Why public genomics is not a purely personal decision" by Dan Vorhaus](http://genomesunzipped.org/2010/10/why-public-genomics-is-not-a-purely-personal-decision.php) may be a useful one to share with your family.  It is an article published in Genomes Unzipped where Dan Vorhaus discussing the potential impact of public genomics on the families of participants. In Dan Vorhaus's article, he also includes a copy of the letter he sent to his own family.
 
 ## Specimens/Sequencing
 ### In what order are participants sequenced?
