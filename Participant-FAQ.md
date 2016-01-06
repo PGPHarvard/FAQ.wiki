@@ -33,7 +33,7 @@ At this time we are not set up for participants to fund their own sequencing thr
 
 The Harvard PGP cannot directly recommend or endorse Direct to Consumer (DTC) sequencing providers. However, you may find this [List of Personal Genome Sequencing and Interpretation Services](http://arep.med.harvard.edu/gmc/genome_services.html) a useful place to start your own research into what may be appropriate for you. This list is not necessarily up-to-date, comprehensive, or recommended by the PGP or any affiliated institutions.
 
-Participants now have an additional option for sequencing through the [recently announced sequencing opportunity for PGP participants](http://www.prnewswire.com/news-releases/veritas-genetics-breaks-1000-whole-genome-barrier-300150585.html) through Veritas Genetics, which will be set up as a third party activity in the coming weeks.
+Participants now have an additional option for sequencing through the [recently announced sequencing opportunity for PGP participants](http://www.prnewswire.com/news-releases/veritas-genetics-breaks-1000-whole-genome-barrier-300150585.html) through Veritas Genetics, which is now set up as a [third party activity](https://my.pgp-hms.org/third_party/study/31) through your Harvard PGP account.
 
 ### Donation of other genetic data
 At this time the Harvard PGP is not set up to accept donation of other genetic data except under special circumstances. We are working on having the capability, however. Please contact us if you have questions.
