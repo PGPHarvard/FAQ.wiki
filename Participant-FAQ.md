@@ -65,6 +65,9 @@ However, if you feel that you would no longer like to receive emails from the Ha
 
 If you choose that option, you can continue to keep up to date with news about this study by following the [PersonalGenomes.org blog](http://blog.personalgenomes.org). It is a great way to stay in touch with what is happening with the PGP.
 
+### How can I reset my password on my PGP account? 
+That's easy! Just go [here](https://my.pgp-hms.org/password/new) and a new password will be sent to your PGP email address. 
+
 ### How can I get a VCF file for my genome?
 If you are familiar with commandline tools, please use cgatools mkvcf. 
 
