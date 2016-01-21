@@ -65,19 +65,17 @@ However, if you feel that you would no longer like to receive emails from the Ha
 
 If you choose that option, you can continue to keep up to date with news about this study by following the [PersonalGenomes.org blog](http://blog.personalgenomes.org). It is a great way to stay in touch with what is happening with the PGP.
 
+## My PGP Account
 ### How can I reset my password on my PGP account? 
 That's easy! Just go [here](https://my.pgp-hms.org/password/new) and a new password will be sent to your PGP email address. 
 
 ### How can I get a VCF file for my genome?
-If you are familiar with commandline tools, please use cgatools mkvcf. 
+PGP genomes are not provided in VCF file format. However, 
 
-If not, we have created some VCF files for participants, so you can check here:
-https://workbench.su92l.arvadosapi.com/collections/su92l-4zz18-ppslk16xrt1fdoo#
-
-You can map between your huID and the filename above by checking the CGI filename of your sample at https://my.pgp-hms.org/public_genetic_data .
-For instance, hu24A473 maps to GS03132-DNA_F01.
-
-Otherwise, we probably will not be able to help you. Sorry!
+   * **If you are familiar with commandline tools, please use cgatools mkvcf. 
+   * **If not, we have created a few VCF files for participants, so you can check here:
+https://workbench.su92l.arvadosapi.com/collections/su92l-4zz18-ppslk16xrt1fdoo#  You can map between your huID and the filename above by checking the CGI filename of your sample at https://my.pgp-hms.org/public_genetic_data . For instance, hu24A473 maps to GS03132-DNA_F01.
+   * **Join [Open Humans](https://www.openhumans.org)- Open Humans has the ability to automatically create a VCF translation of your PGP data for you. Open Humans is a project of PersonalGenomes.org, co-founded by Jason Bobe and Madeleine Ball. The Open Humans website is not itself a study, but does contain an IRB-approved study (PI: Madeleine Ball) for members that wish to publicly share data.
 
 ## Microsoft Healthvault
 ### How do I upload my medical records to Healthvault?
