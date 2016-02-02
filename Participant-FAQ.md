@@ -70,12 +70,12 @@ If you choose that option, you can continue to keep up to date with news about t
 That's easy! Just go [here](https://my.pgp-hms.org/password/new) and a new password will be sent to your PGP email address. 
 
 ### How can I get a VCF file for my genome?
-PGP genomes are not provided in VCF file format. However, 
+PGP genomes are not originally in VCF file format. However, 
 
-   * If you are familiar with commandline tools, please use cgatools mkvcf. 
-   * If not, we have created a few VCF files for participants, so you can check here:
+   * If you are familiar with commandline tools, you could try using [cgatools mkvcf](http://cgatools.sourceforge.net/) (Complete Genomics software), or [cgivar2gvcf](https://github.com/madprime/cgivar2gvcf/) (a third party Python package).
+   * We have created some VCF files for participants. You can check here:
 https://workbench.su92l.arvadosapi.com/collections/su92l-4zz18-ppslk16xrt1fdoo#  You can map between your huID and the filename above by checking the CGI filename of your sample at https://my.pgp-hms.org/public_genetic_data . For instance, hu24A473 maps to GS03132-DNA_F01.
-   * Join [Open Humans](https://www.openhumans.org)- Open Humans has the ability to automatically create a VCF translation of your PGP data for you. Open Humans is a project of PersonalGenomes.org, co-founded by Jason Bobe and Madeleine Ball. The Open Humans website is not itself a study, but does contain an IRB-approved study (PI: Madeleine Ball) for members that wish to publicly share data. You can click [here](https://my.pgp-hms.org/open_humans/participate) to link your PGP account to Open Humans. 
+   * Join [Open Humans](https://www.openhumans.org) - Open Humans will automatically create a VCF translation of PGP var format genome data. Open Humans is a project of PersonalGenomes.org, co-founded by Jason Bobe and Madeleine Ball. You can click [here](https://my.pgp-hms.org/open_humans/participate) to link your PGP account to Open Humans.
 
 ## Microsoft Healthvault
 ### How do I upload my medical records to Healthvault?
