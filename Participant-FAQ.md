@@ -77,6 +77,19 @@ PGP genomes are not originally in VCF file format. However,
 https://workbench.su92l.arvadosapi.com/collections/su92l-4zz18-ppslk16xrt1fdoo#  You can map between your huID and the filename above by checking the CGI filename of your sample at https://my.pgp-hms.org/public_genetic_data . For instance, hu24A473 maps to GS03132-DNA_F01.
    * Join [Open Humans](https://www.openhumans.org) - Open Humans will automatically create a VCF translation of PGP var format genome data. Open Humans is a project of PersonalGenomes.org, co-founded by Jason Bobe and Madeleine Ball. You can click [here](https://my.pgp-hms.org/open_humans/participate) to link your PGP account to Open Humans.
 
+## How can I upload other genetic data? 
+### 23andme
+You may find instructions on uploading your 23andMe results here: https://my.pgp-hms.org/user_files/new
+
+Select "genetic data - 23andMe". When you select this, you will see a large box to the right. In that box will be instructions for uploading your 23andMe file. The 23andMe file comes with your name on the file. If you choose to leave your name on the file, choose option 1. If you would like to remove your name from the file, you want to select option 2 and then follow the instructions for unzipping and renaming the file. Then you can upload it to the PGP site. As always, remember that we cannot absolutely guarantee that the file does not contain your name or username somewhere else in the file.
+
+Also be aware that removing a name does not guarantee the data remains anonymous, as genetic data inherently contains a lot of potentially identifying information. Two interesting examples can be found here: Modeling 3D Facial Type from DNA http://www.plosgenetics.org/article/info%3Adoi%2F10.1371%2Fjournal.pgen.1004224 and Identifying Personal Genomes by Surname Inference http://www.sciencemag.org/content/339/6117/321 . You might also want to check out our blog post from May of 2013 on this issue if you haven't already: A Very Personal Genome Project http://blog.personalgenomes.org/2013/05/02/a-very-personal-genome-project/ 
+
+### Genes for Good
+You may upload your Genes for Good data by going here: https://my.pgp-hms.org/user_files/new Please select the “other” category and label your data as "Genes for Good."
+
+At this point, however, the Harvard PGP is not able to support a report on this data. In the future, our sister project Open Humans hopes to add support for projects like Genes for Good, and it is extremely helpful to know the data format. We send you a BIG THANK YOU for this contribution so that Open Humans and others can know what this data looks like so that reports and relationships can be built in the future.
+
 ## Microsoft Healthvault
 ### How do I upload my medical records to Healthvault?
 You can find instructions on your PGP Harvard account. Please follow the [instructions](https://my.pgp-hms.org/phrccr) there. If you have problems, please let us know. 
