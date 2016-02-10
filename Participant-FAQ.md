@@ -102,6 +102,11 @@ If you're able to export PDF, then maybe you can upload that to your profile. Yo
 
 The data would then be linked to your profile, and if anyone wants to do a deep dive into your health data, it will be there. In the future, there may be the capability of analyzing data with optical character recognition. 
 
+## Can data be contributed for a deceased participant? 
+While it is possible to contribute data (including sequencing data) from a deceased participant, the Harvard PGP is not able to accept sample donations at this time. 
+
+We can, however, provide a list of sequencing and interpretation services, and perhaps one of them may be able to help you with the sample you have. 
+
 ## How can I withdraw from the Harvard PGP? 
 You are free to decide at any time that you no longer want your tissue samples, DNA sequence data, cell lines or other information to be used as part of this study. However, it may not be possible to prevent the future use of your data, cell lines and/or other information in certain circumstances. For more information on this, please refer to the [consent for participation PDF](https://my.pgp-hms.org/static/PGP_Consent_2015-05-05_online_stamped.pdf). 
 
