@@ -38,6 +38,13 @@ Participants now have an additional option for sequencing through the [recently 
 ### Donation of other genetic data
 At this time the Harvard PGP is not set up to accept donation of other genetic data except under special circumstances. We are working on having the capability, however. Please contact us if you have questions.
 
+### Cell Lines
+There is no financial gain or profit from cell line licensing for the study. From our informed consent: https://my.pgp-hms.org/static/PGP_Consent_2015-05-05_online_stamped.pdf
+
+"Cell lines may be made available by the PGP to third parties under agreements approved and entered into by the PGP without your additional notification or consent. These agreements may permit your cell lines to be used for research, patient care, commercial or other purposes, including genetic modification of the cells or mixing of human and nonhuman cells in animal models. Neither you nor the PGP will be able to restrict or specify the type of research or other purposes for which your cell lines will or will not be used. Other than for purposes of cost recovery, the PGP will not license participant cell lines to any third party for the financial gain or commercial profit of the PGP."
+
+For cell lines to date, these have been managed by biobank policies that our study does not control. We strongly prefer repositories that make materials broadly available with minimal restriction and without profit seeking, as is the spirit of our project. However, even nonprofit organizations like Coriell (which hosts some PGP cell lines) have a fee used to cover costs. Ultimately the policies of those institutions will determine the access and costs for obtaining samples of cell lines they manage.
+
 ### What happened to my saliva sample?
 The PGP collected saliva samples from many PGP participants in the past. Those samples are still safely banked, and that is incredibly valuable data that we hope to utilize one day.
 
