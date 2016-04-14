@@ -55,6 +55,9 @@ When our project produces genome data for a participant, this typically means:
    * Currently, our genomes are produced by Complete Genomics. Technical details about their raw data files can be found in their [documentation](http://www.completegenomics.com/customer-support/documentation/100357139-2/).
    * We share a genome's raw "sequence" data (variant and coverage information). Large technical files might not be in the initial release. If/when we do make additional files public, you'll have access to these by virtue of knowing your participant ID.
 
+## How can I find out more about a specific (rare) disease? 
+The Harvard PGP isn't able to do clinical investigations for specific diseases. If you're interested in connecting to clinical genetics groups regarding your rare disease and genome, you might be interested in the [Matchmaker Exchange[(http://www.matchmakerexchange.org/i_am_a_patient.html).
+
 ## Can the Harvard PGP help with my health problems?
 We deeply appreciate how willing our participants are to publicly share their genetic data. Often participants have become interested in this mission as a result their own genetic disease, and together they are building valuable public data for understanding our genomes.
 
