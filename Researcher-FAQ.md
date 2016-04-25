@@ -50,7 +50,7 @@ All genomic and health data available on the Harvard Personal Genome Project pag
 
 Often, a `.json` extension can be added to the end to receive the information in `JSON` format from the Harvard Personal Genome Project website.
 
-For example, [https://my.pgp-hms.org/profile/hu43860C.json](https://my.pgp-hms.org/profile/hu43860C.json) will return the JSON formatted page for the [hu4380C participant's profile page]https://my.pgp-hms.org/profile/hu43860C). The same data may be accessed through [https://my.pgp-hms.org/profile_public?hex=hu43860C&format=json](https://my.pgp-hms.org/profile_public?hex=hu43860C&format=json).
+For example, [https://my.pgp-hms.org/profile/hu43860C.json](https://my.pgp-hms.org/profile/hu43860C.json) will return the JSON formatted page for the [hu4380C participant's profile page](https://my.pgp-hms.org/profile/hu43860C). The same data may be accessed through [https://my.pgp-hms.org/profile_public?hex=hu43860C&format=json](https://my.pgp-hms.org/profile_public?hex=hu43860C&format=json).
 
 Other pages can be done in the same way.  For example:
 
