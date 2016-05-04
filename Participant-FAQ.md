@@ -72,9 +72,42 @@ However, if you feel that you would no longer like to receive emails from the Ha
 
 If you choose that option, you can continue to keep up to date with news about this study by following the [PersonalGenomes.org blog](http://blog.personalgenomes.org). It is a great way to stay in touch with what is happening with the PGP.
 
+--
+
 ## My PGP Account
 ### How can I reset my password on my PGP account? 
-That's easy! Just go [here](https://my.pgp-hms.org/password/new) and a new password will be sent to your PGP email address. 
+That's easy! Just go [here](https://my.pgp-hms.org/password/new) and a new password will be sent to your PGP email address.
+
+### I'm unable to download a VCF/BAM/GFF/etc. file from my browser, what do I do?
+
+Downloading large files from the browser sometimes has problems, either because of the file size,
+network interruptions or other issues. Tools that are specifically
+designed for downloading files, sometimes called 'Download Managers', can be used to retrieve
+these large files.
+
+Here are some suggestions, depending on your operating system:
+
+##### _Windows and Mac Users_
+
+One alternative is to use install tool called [Free Download Manager](http://www.freedownloadmanager.org/download.htm).
+Follow the instructions on how to install the appropriate Free Download Manager program for your operating system and
+install the software.  When Free Download Manager is installed, provide it with download link of the file you're trying
+to download.
+
+##### _Linux Users_
+
+If you're comfortable with the shell, you can use either `wget` or `curl` to download.
+For example, if you wanted to download `https://my.pgp-hms.org/user_file/download/41` the following commands would work:
+
+```
+wget 'https://my.pgp-hms.org/user_file/download/41' -O hu43860C-23andMe.txt.gz
+```
+
+or
+
+```
+curl  'https://my.pgp-hms.org/user_file/download/41' -o hu43860C-23andMe.txt.gz
+```
 
 ### How can I get a VCF file for my genome?
 PGP genomes are not originally in VCF file format. However, 
