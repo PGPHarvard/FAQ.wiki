@@ -125,10 +125,16 @@ Select "genetic data - 23andMe". When you select this, you will see a large box 
 
 Also be aware that removing a name does not guarantee the data remains anonymous, as genetic data inherently contains a lot of potentially identifying information. Two interesting examples can be found here: Modeling 3D Facial Type from DNA http://www.plosgenetics.org/article/info%3Adoi%2F10.1371%2Fjournal.pgen.1004224 and Identifying Personal Genomes by Surname Inference http://www.sciencemag.org/content/339/6117/321 . You might also want to check out our blog post from May of 2013 on this issue if you haven't already: A Very Personal Genome Project http://blog.personalgenomes.org/2013/05/02/a-very-personal-genome-project/ 
 
+NOTE: If you are getting an error when uploading your data set, it may be caused by an incompatibility with the browser you are using. Please try with the latest version of Firefox or Chrome and then it should work
+fine.
+
 ### Genes for Good
 You may upload your Genes for Good data by going here: https://my.pgp-hms.org/user_files/new Please select the “other” category and label your data as "Genes for Good."
 
 At this point, however, the Harvard PGP is not able to support a report on this data. In the future, our sister project Open Humans hopes to add support for projects like Genes for Good, and it is extremely helpful to know the data format. We send you a BIG THANK YOU for this contribution so that Open Humans and others can know what this data looks like so that reports and relationships can be built in the future.
+
+NOTE: If you are getting an error when uploading your data set, it may be caused by an incompatibility with the browser you are using. Please try with the latest version of Firefox or Chrome and then it should work
+fine.
 
 ## Microsoft Healthvault
 ### How do I upload my medical records to Healthvault?
