@@ -79,6 +79,7 @@ If you choose that option, you can continue to keep up to date with news about t
 ### How can I reset my password on my PGP account? 
 That's easy! Just go [here](https://my.pgp-hms.org/password/new) and a new password will be sent to your PGP email address.
 
+##Downloading My Genome
 ### What is the difference between a VCF and BAM file for my genome?
 For almost all purposes, the raw data individuals and researchers seek is VCF data. VCF stands for "variant call format". A VCF file is "your genome" and contains your raw genome sequence information. BAM data has very limited technical utility: it can be reprocessed to reproduce the VCF file. Only highly technical experts with access to strong computational infrastructure are capable of BAM data reanalysis.
 
@@ -156,10 +157,10 @@ While it is possible to contribute data (including sequencing data) from a decea
 
 We can, however, provide a list of [sequencing and interpretation services](http://arep.med.harvard.edu/gmc/genome_services.html), and perhaps one of them may be able to help you with the sample you have. 
 
-### How can I withdraw from the Harvard PGP? 
+## How can I withdraw from the Harvard PGP? 
 You are free to decide at any time that you no longer want your tissue samples, DNA sequence data, cell lines or other information to be used as part of this study. However, it may not be possible to prevent the future use of your data, cell lines and/or other information in certain circumstances. For more information on this, please refer to the [consent for participation PDF](https://my.pgp-hms.org/static/PGP_Consent_2015-05-05_online_stamped.pdf). 
 
-### What has the PGP data been used for?
+## What has the PGP data been used for?
 The PGP data has been helpful to many researchers, however since we do require neither credit nor notice be given to the PGP for use of the data we cannot provide a comprehensive listing. Below are a few publications using PGP data:
 
 * [Informing the Design of Direct-to-Consumer Interactive Personal Genomics Reports. 2015.](http://www.jmir.org/2015/6/e146/)
