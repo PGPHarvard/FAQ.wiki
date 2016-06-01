@@ -74,17 +74,17 @@ If you choose that option, you can continue to keep up to date with news about t
 
 --
 
-## My PGP Account - Uploading, Downloading, Resetting, and Adding
+## My PGP Account - Uploading, Downloading, Resetting, and Adding Data
+
 ### How can I reset my password on my PGP account? 
 That's easy! Just go [here](https://my.pgp-hms.org/password/new) and a new password will be sent to your PGP email address.
 
-## Downloading My Genome
-### What is the difference between a VCF and BAM file for my genome?
+## Downloading Your Genome
 
+### What is the difference between a VCF and BAM file for my genome?
 For almost all purposes, the raw data individuals and researchers seek is VCF data. VCF stands for "variant call format". A VCF file is "your genome" and contains your raw genome sequence information. BAM data has very limited technical utility: it can be reprocessed to reproduce the VCF file. Only highly technical experts with access to strong computational infrastructure are capable of BAM data reanalysis.
 
 ### I'm unable to download a VCF/BAM/GFF/etc. file from my browser, what do I do?
-
 Downloading large files from the browser sometimes has problems, either because of the file size,
 network interruptions or other issues. Tools that are specifically
 designed for downloading files, sometimes called 'Download Managers', can be used to retrieve
