@@ -123,7 +123,7 @@ https://workbench.su92l.arvadosapi.com/collections/su92l-4zz18-ppslk16xrt1fdoo# 
 
 ## How can I upload other genetic data? 
 ### 23andme
-You may find instructions on uploading your 23andMe results here: https://my.pgp-hms.org/user_files/new
+You can find instructions on uploading your 23andMe results here: https://my.pgp-hms.org/user_files/new
 
 Select "genetic data - 23andMe". When you select this, you will see a large box to the right. In that box will be instructions for uploading your 23andMe file. The 23andMe file comes with your name on the file. If you choose to leave your name on the file, choose option 1. If you would like to remove your name from the file, you want to select option 2 and then follow the instructions for unzipping and renaming the file. Then you can upload it to the PGP site. As always, remember that we cannot absolutely guarantee that the file does not contain your name or username somewhere else in the file.
 
