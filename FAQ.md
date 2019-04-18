@@ -27,7 +27,7 @@ If you successfully complete this Eligibility Screening and are subsequently enr
 
 ### How is the Harvard PGP different from direct-to-consumer services that provide ancestry data, clinical genome sequencing, or other genomic data?
 
-The PGP's goal is to accelerate research into human health and biology by collecting and sharing genomes and other data from people who have generously chosen to donate their data to the public domain. As such, our primary focus is on supporting research and not on the delivery of a product on a set timeframe. Analysis is a strong interest of our participants, but it's also expensive to perform and maintain, and so our support for it must be minimal in order to achieve our main goals. You may want to consider various commercial services that perform interpretations of genomic data, including 23andme, Family Tree DNA, or other third party analysis tools (many of these are listed by [23andyou](http://www.23andyou.com/3rdparty)).
+The PGP's goal is to accelerate research into human health and biology by collecting and sharing genomes and other data from people who have generously chosen to donate their data to the public domain. As such, our primary focus is on supporting research and not on the delivery of a product on a set timeframe. Analysis is a strong interest of our participants, but it's also expensive to perform and maintain, and so our support for it must be minimal in order to achieve our main goals. You may want to consider various commercial services that perform interpretations of genomic data, including 23andme, Family Tree DNA, or other third party analysis tools.
 
 
 # Misc. FAQ
