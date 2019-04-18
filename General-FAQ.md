@@ -7,9 +7,9 @@
 That is a decision you should make after thoroughly reading and understanding the participation documents on the [Harvard PGP site](http://www.personalgenomes.org/harvard/sign-up).  Should you decide to join the Harvard PGP, you will then need to successfully complete the enrollment process. Participation isn't for everyone.
 
 ### Are you still enrolling participants?
-Yes, we are still accepting volunteers age 18 and older. Note that we in August 2015 we reduced the minimum enrollment age from 21 to 18. You can find out more about participating in the [Harvard Personal Genome Project sign up page](http://www.personalgenomes.org/harvard/sign-up)
+Yes, we are still accepting volunteers age 18 and older. Note that in August 2015 we reduced the minimum enrollment age from 21 to 18. You can find out more about participating in the [Harvard Personal Genome Project sign up page](http://www.personalgenomes.org/harvard/sign-up)
 
-### Why do I have to get 100% on  your eligibility questionnaire before I can join?
+### Why do I have to get 100% on your eligibility questionnaire before I can join?
 To date, the PGP remains an unprecedented project. No other United States studies are generating and publicly sharing diverse and identifiable personal data. Given this unique position, the Harvard PGP feels strongly that all participants need to understand clearly what the personal implications are before they participate. We also feel strongly that it is our duty to lay the best ethical foundation possible for any future studies that may follow the PGP model.
 
 It is critical in groundbreaking studies like this one that participants have a strong understanding of the complex, nontrivial risks involved in participation, and that necessarily requires a significant consent process.
