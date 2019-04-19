@@ -29,8 +29,5 @@ If you successfully complete this Eligibility Screening and are subsequently enr
 
 The PGP's goal is to accelerate research into human health and biology by collecting and sharing genomes and other data from people who have generously chosen to donate their data to the public domain. As such, our primary focus is on supporting research and not on the delivery of a product on a set timeframe. Analysis is a strong interest of our participants, but it's also expensive to perform and maintain, and so our support for it must be minimal in order to achieve our main goals. You may want to consider various commercial services that perform interpretations of genomic data, including 23andme, Family Tree DNA, or other third party analysis tools.
 
-
-# Misc. FAQ
-
 ## Website issues
-If you have having trouble with our PGP website, please contact use at support at hu dot pgp dash hms dot org, and we will try to fix the problem as soon as possible.
+If you are having trouble with our PGP website, please contact us at support@hu.pgp-hms.org and we will try to fix the problem as soon as possible.
